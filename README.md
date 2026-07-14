@@ -64,33 +64,3 @@ python -m PcapXray.app
 | TCP RST Flood | RST from external IPs | high |
 | NTP DDoS | frequent NTP requests | high |
 
-## Project Structure
-
-```
-PcapXray/
-├── PcapXray/
-│   ├── __init__.py
-│   ├── __main__.py
-│   ├── app.py              # Flask web-интерфейс
-│   ├── cli.py              # CLI точка входа
-│   ├── parser.py           # Загрузка PCAP
-│   ├── knowledge.py        # База знаний по атакам
-│   ├── scorer.py           # Расчёт вероятности
-│   ├── grouper.py          # Группировка алертов
-│   ├── reporter.py         # HTML-отчёт
-│   └── detectors/
-│       ├── port_scan.py
-│       ├── brute_force.py
-│       ├── web_attack.py
-│       ├── dns.py
-│       ├── arp.py
-│       ├── arp_spoof_mac.py
-│       ├── icmp.py
-│       ├── icmp_tunnel.py
-│       ├── ssh_scan.py
-│       ├── tls.py
-│       ├── tcp_rst.py
-│       └── ntp_ddos.py
-├── requirements.txt
-└── README.md
-```
