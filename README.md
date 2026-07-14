@@ -39,8 +39,6 @@ python -m PcapXray capture.pcap --output ./reports
 python -m PcapXray.app
 ```
 
-Открой `http://127.0.0.1:5001`
-
 ## Detectors
 
 | Detector | Type | Severity |
